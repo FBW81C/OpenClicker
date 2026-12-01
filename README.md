@@ -59,7 +59,7 @@ All functionality runs **locally, offline, and without telemetry**.
 - Windows
 
 ## License
-see LICENSE.txt
+see LICENSE.md
 
 ## Links
 - GitHub: https://github.com/FBW81C/OpenClicker  
